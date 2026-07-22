@@ -1,78 +1,56 @@
-## Privacy & Data Protection
+# Privacy & Data Protection Policy — Social Sentry
 
-At Social Sentry, privacy is a core design principle.
+**Effective Date:** July 2026  
+**App:** Social Sentry — Focus & Block (`com.socialsentry.ai`)  
+**Developer Contact:** [mkshaon2024@gmail.com](mailto:mkshaon2024@gmail.com)  
 
-Most blocking, monitoring, focus enforcement, NSFW detection, scrolling analysis, productivity tracking, and digital wellbeing features operate directly on your device whenever technically possible.
+At **Social Sentry**, your privacy is our top priority. We believe in total transparency: you can use our app’s core blocking and focus features completely offline without creating an account or sharing any personal data.
 
-### On-Device Processing
+---
 
-The following features primarily process information locally on your device:
+### 🟢 1. Use Social Sentry Without an Account (100% Private & Local)
 
-* Reels and Shorts detection
-* Social media blocking
-* Study Mode enforcement
-* Safety Mode
-* Scroll Limiter
-* App Usage Limits
-* Website Blocking
-* Adult Content Detection
-* NSFW Shield
-* Focus Session Tracking
-* Habit and Discipline Statistics
+You do **NOT** need to create an account or provide any personal information to use Social Sentry's core features. The following features run **100% locally on your device**:
 
-Personal content such as messages, passwords, banking information, photos, videos, emails, and private conversations are not collected for advertising purposes.
+- Social Media Reels & Shorts Blocker
+- App, Website, and Adult Content (NSFW) Blocker
+- Study Mode, Safety Mode, and Scroll Limiter
+- Local Usage Statistics and Focus Timers
 
-### Community Features
+> **Note on Permissions:** Accessibility and Usage Stats permissions are used strictly on your device to detect active apps and block distraction screens in real time. **No browsing history or app usage data is ever collected, stored, or sent to any server.**
 
-Certain optional community features require limited cloud synchronization.
+---
 
-When you voluntarily participate in community features, we may store:
+### ☁️ 2. Minimal Data Collected for Optional Online Features
 
-* Username
-* Profile picture
-* XP score
-* Ranking information
-* Study time statistics
-* Community posts
-* Comments
-* Upvotes
-* Public accountability data
+If you choose to create an account, subscribe to Pro, or participate in community features, we process only the minimal data required for those specific services:
 
-Only information that you intentionally choose to share through community features may become visible to other users.
+| Feature | Data Collected | Why It Is Used |
+|---|---|---|
+| **Account Creation** *(Optional)* | Name, Email Address, Phone Number | To manage your account and secure login via Supabase. |
+| **Pro Subscription** | Purchase History & Transaction IDs | To activate, verify, and restore your Pro subscription status. |
+| **Community Map** *(Optional)* | Approximate Location | **Only** collected if you explicitly enable the Community Map and grant permission. |
+| **Community & Ranks** *(Optional)* | Avatar, Study Time, Aura XP Score | To display your profile and progress on the public leaderboard. |
+| **Crash Fixes & Stability** | Anonymized Crash Logs & Diagnostics | Collected automatically via Firebase Crashlytics to diagnose and fix app crashes. |
 
-### AI Features
+---
 
-Social Sentry's AI features are designed with privacy in mind.
+### 🔒 3. Our Privacy Commitments
 
-Where technically possible, processing is performed on-device or with minimal information required to generate responses.
+- 🚫 **No Selling Data:** We never sell, rent, or monetize your personal data.
+- 🚫 **No Advertisements:** Social Sentry is 100% ad-free with zero third-party ad trackers.
+- 🔐 **Encrypted Transmission:** All communication with our servers is encrypted using HTTPS/TLS.
 
-Users should avoid sharing highly sensitive personal, financial, medical, or confidential information through AI chat features.
+---
 
-### Data Encryption
+### 🗑️ 4. Your Right to Delete Data
 
-Data transmitted between your device and Social Sentry services is encrypted using industry-standard secure connections.
+You can request complete deletion of your account and associated cloud data at any time:
+- **In-App:** Profile → Settings → Delete Account
+- **Direct Request:** Email [mkshaon2024@gmail.com](mailto:mkshaon2024@gmail.com)
 
-Sensitive account and subscription information is protected using modern security practices.
+---
 
-### We Do Not
+### 📩 Contact & Questions
 
-* Sell personal information
-* Share personal information with advertisers
-* Read private messages for advertising purposes
-* Collect banking passwords or PINs
-* Collect payment account credentials
-* Track users across unrelated third-party applications for advertising purposes
-
-### Your Control
-
-You control what information is shared with the Social Sentry community.
-
-Many productivity, blocking, and digital wellbeing features continue to function without publicly sharing personal activity with other users.
-
-### Contact Us
-
-If you have questions, concerns, or requests regarding this Privacy Policy or your data, please contact us:
-
-**Email:** [socialsentryapp@gmail.com](mailto:socialsentryapp@gmail.com)
-
-We will make reasonable efforts to respond to privacy-related inquiries in a timely manner.
+If you have any questions about this Privacy Policy, please reach out to us at [mkshaon2024@gmail.com](mailto:mkshaon2024@gmail.com).
