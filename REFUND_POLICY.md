@@ -72,7 +72,7 @@ Processing times may vary.
 
 For refund requests or billing support, please contact:
 
-**Email:** [socialsentryapp@gmail.com](mailto:socialsentryapp@gmail.com)
+**Email:** [ssapphelp@gmail.com](mailto:ssapphelp@gmail.com)
 
 Our team will review your request and respond as soon as reasonably possible.
 

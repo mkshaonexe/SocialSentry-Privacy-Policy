@@ -1,6 +1,6 @@
 # Social Sentry — Privacy Policy
 
-**Version:** 1.16  
+**Version:** 1.17  
 **Last updated:** 24 December 2026  
 **App:** Social Sentry — Focus & Block (`com.socialsentry.ai`)  
 **Canonical URL:** https://socialsentry.online/privacy-policy
@@ -11,7 +11,7 @@
 
 ## English
 
-**Privacy Policy** · App: Social Sentry — Focus & Block (com.socialsentry.ai) · Version 1.16 · Last updated: 24 December 2026
+**Privacy Policy** · App: Social Sentry — Focus & Block (com.socialsentry.ai) · Version 1.17 · Last updated: 24 December 2026
 
 **In short:** what happens on your phone stays on your phone. Only what is needed for your account, study, community and support leaves the device — and every item is named below. We show no ads and we never sell your data.
 
@@ -63,7 +63,7 @@ While your support request is open, if the team asks for it, the app sends a sna
 
 #### 3.7 About app analytics — plainly
 
-Firebase Analytics and Crashlytics are always on. When you are signed in, events are tied to your account ID; **the names of sites you block or unblock and your raw device ID are not sent**. This is not for advertising and is never shared with data brokers. (How to check: section 6.)
+Firebase Analytics and Crashlytics are always on. When you are signed in, events are tied to your account ID; **the names of sites you block or unblock are not sent**. Your device ID is used so the app works without an account, to keep a purchase with your phone and to stop coupon or referral abuse; one diagnostic event (Accessibility switched off) also carries it. This is not for advertising and is never shared with data brokers. (How to check: section 6.)
 
 #### 3.8 Payments · 3.9 Referral, affiliate, bot, AI
 
@@ -143,19 +143,22 @@ And nobody else. We work with no data brokers, ad networks or data sellers.
 - **Honest limits:** we do not claim “fully encrypted” or “end-to-end encrypted” — data is kept under controlled access on our servers and traffic is encrypted in transit.
 - **If something happens:** any security incident is announced as soon as possible in the app and on this page.
 
-To report a security concern: socialsentryapp@gmail.com
+To report a security concern: ssapphelp@gmail.com
 
 ### 8. Your right to delete
 
 **How to ask — any one of these:**
 
-- **In the app:** Profile → Profile settings → Delete Account.
+- **In the app (version 3.7.9 and later):** Profile → Profile settings → Delete Account — a short form (full name, contact number, email, reason) that also sends the protections active on your device.
+- **On the website:** socialsentry.online/delete-account — sign in with Google first, then the same form.
 - **By email:** ssapphelp@gmail.com, subject “Delete My Account”, from the email you sign in with.
 - **In support chat:** tell the team.
 
-**Why not instant:** Social Sentry exists to protect people from their own impulses — nobody should be able to wipe their protections in one angry tap. We only verify the request came from your account, then **delete by hand within 2–3 business days**. A genuine request is never refused or stalled.
+**Why not instant:** Social Sentry exists to protect people from their own impulses — nobody should be able to wipe their protections in one angry tap. We verify the request came from your account, give you a request ID, then **delete by hand, normally within 3 business days and in any case within 7 business days**. A genuine request is never refused or stalled.
 
-**One condition:** if Strict Mode, Uninstall Protection or App Limits are on, turn them off in the app's normal way first — otherwise they remain on the phone after the account is gone.
+**One condition:** turn off every protection in the app first — Monk Mode, Lock My Phone, Strict Mode, Uninstall Protection, Schedule Block, Website Blocker, App Block and Accountability Partner — and cancel any active subscription. Otherwise they remain on the phone after the account is gone, and an active subscription blocks the request.
+
+**No refund after deletion:** deleting your account does not refund or return a subscription; see the Refund Policy.
 
 **Removed:** profile, study and ranking, club/community/chat, partner links and messages, support history, referral/bot data linked to you.
 
@@ -180,25 +183,25 @@ To report a security concern: socialsentryapp@gmail.com
 
 ### 11. Date, changes and contact
 
-**11.1 Date:** this policy is version 1.16, last updated 24 December 2026.
+**11.1 Date:** this policy is version 1.17, last updated 24 December 2026.
 
 **11.2 Changes:** material changes get a new version and a notice on this page and in the app. If you disagree, you can delete your account (8). Earlier versions are available on request.
 
 **11.3 Contact:**
 
-- Privacy and data: socialsentryapp@gmail.com
+- Privacy and data: ssapphelp@gmail.com
 - Support: ssapphelp@gmail.com
 - Developer: mkshaon.com (mkshaon2024@gmail.com)
 
 **11.4 Where it applies:** the same policy appears in the app, at socialsentry.online/privacy-policy and on the Play Store listing. Applicable law: Bangladesh data-protection law and the Google Play User Data policy.
 
-*Social Sentry Privacy Policy · Version 1.16 · Last updated 24 December 2026*
+*Social Sentry Privacy Policy · Version 1.17 · Last updated 24 December 2026*
 
 ---
 
 ## বাংলা
 
-**প্রাইভেসি পলিসি** · অ্যাপ: Social Sentry — Focus & Block (com.socialsentry.ai) · সংস্করণ 1.16 · সর্বশেষ হালনাগাদ: ২৪ ডিসেম্বর ২০২৬
+**প্রাইভেসি পলিসি** · অ্যাপ: Social Sentry — Focus & Block (com.socialsentry.ai) · সংস্করণ 1.17 · সর্বশেষ হালনাগাদ: ২৪ ডিসেম্বর ২০২৬
 
 **সংক্ষেপে:** আপনার ফোনে যা হয়, ফোনেই থাকে। সার্ভারে যায় শুধু যেটুকু ছাড়া অ্যাকাউন্ট, পড়াশোনা, কমিউনিটি বা সাপোর্ট চলে না — নিচে প্রতিটা জিনিস নাম ধরে লেখা আছে। আমরা বিজ্ঞাপন দেখাই না, আপনার ডাটা কারও কাছে বিক্রি করি না।
 
@@ -250,7 +253,7 @@ Social Sentry একজন মানুষের বানানো অ্যা
 
 #### ৩.৭ অ্যাপের হিসাব (Analytics) সম্পর্কে সৎ কথা
 
-Firebase Analytics ও Crashlytics সব সময় চালু থাকে। অ্যাকাউন্ট থাকলে অ্যাকাউন্ট আইডি যুক্ত থাকে; **কোন সাইট আপনি ব্লক বা আনব্লক করলেন তার নাম, বা আপনার আসল ডিভাইস আইডি এখানে যায় না**। এগুলো বিজ্ঞাপনের জন্য নয়, কোনো ডাটা ব্রোকারের সঙ্গেও শেয়ার হয় না। (কীভাবে যাচাই করবেন: ধারা ৬।)
+Firebase Analytics ও Crashlytics সব সময় চালু থাকে। অ্যাকাউন্ট থাকলে অ্যাকাউন্ট আইডি যুক্ত থাকে; **কোন সাইট আপনি ব্লক বা আনব্লক করলেন তার নাম পাঠানো হয় না**। ডিভাইস আইডি লাগে অ্যাকাউন্ট ছাড়া অ্যাপ চালাতে, কেনা প্ল্যান ফোনের সাথে রাখতে আর কুপন বা রেফারেলের অপব্যবহার ঠেকাতে; একটি ডায়াগনস্টিক ইভেন্টেও (Accessibility বন্ধ হলে) এটি যায়। এগুলো বিজ্ঞাপনের জন্য নয়, কোনো ডাটা ব্রোকারের সঙ্গেও শেয়ার হয় না। (কীভাবে যাচাই করবেন: ধারা ৬।)
 
 #### ৩.৮ পেমেন্ট · ৩.৯ রেফারেল, অ্যাফিলিয়েট, বট, AI
 
@@ -330,19 +333,22 @@ Firebase Analytics ও Crashlytics সব সময় চালু থাকে
 - **সৎ সীমা:** আমরা “সম্পূর্ণ এনক্রিপ্টেড” বা “এন্ড-টু-এন্ড এনক্রিপ্টেড” দাবি করি না — সার্ভারে ডাটা নিয়ন্ত্রিত প্রবেশাধিকারে রাখা হয়, আর যাতায়াত এনক্রিপ্টেড।
 - **কিছু ঘটলে:** কোনো নিরাপত্তা-ঘটনা ধরা পড়লে যত দ্রুত সম্ভব অ্যাপ ও এই পাতায় জানানো হবে।
 
-নিরাপত্তা নিয়ে কিছু জানাতে চাইলে: socialsentryapp@gmail.com
+নিরাপত্তা নিয়ে কিছু জানাতে চাইলে: ssapphelp@gmail.com
 
 ### ৮. ডিলিটও আপনার অধিকার
 
 **কীভাবে বলবেন — যেকোনো একটা:**
 
-- **অ্যাপে:** Profile → Profile settings → Delete Account।
+- **অ্যাপে (3.7.9 ও পরের ভার্সন):** Profile → Profile settings → Delete Account — ছোট ফর্ম (পুরো নাম, ফোন, ইমেইল, কারণ); সাথে ডিভাইসে চালু থাকা প্রোটেকশনের তালিকাও যায়।
+- **ওয়েবসাইটে:** socialsentry.online/delete-account — আগে Google দিয়ে লগইন, তারপর একই ফর্ম।
 - **ইমেইলে:** ssapphelp@gmail.com, সাবজেক্ট “Delete My Account”, যে ইমেইল দিয়ে লগইন করেন সেখান থেকে।
 - **সাপোর্ট চ্যাটে:** টিমকে বলুন।
 
-**কেন সঙ্গে সঙ্গে নয়:** Social Sentry মানুষকে নিজের কাছ থেকে বাঁচাতে বানানো — কেউ যেন রেগে এক ট্যাপে নিজের সব সুরক্ষা মুছে না ফেলে। আমরা শুধু যাচাই করি আবেদনটি আপনার অ্যাকাউন্ট থেকেই এসেছে, তারপর **২–৩ কার্যদিবসের মধ্যে হাতে মুছে দিই**। সত্যিকারের আবেদন আটকে রাখা হয় না।
+**কেন সঙ্গে সঙ্গে নয়:** Social Sentry মানুষকে নিজের কাছ থেকে বাঁচাতে বানানো — কেউ যেন রেগে এক ট্যাপে নিজের সব সুরক্ষা মুছে না ফেলে। আমরা যাচাই করি আবেদনটি আপনার অ্যাকাউন্ট থেকেই এসেছে, একটি রিকোয়েস্ট আইডি দিই, তারপর **সাধারণত ৩ কার্যদিবসের মধ্যে ও সর্বোচ্চ ৭ কার্যদিবসের মধ্যে হাতে মুছে দিই**। সত্যিকারের আবেদন আটকে রাখা হয় না।
 
-**একটি শর্ত:** ফোনে স্ট্রিক্ট মোড, আনইনস্টল প্রোটেকশন বা অ্যাপ-লিমিট চালু থাকলে আগে অ্যাপের নিয়ম মেনে সেগুলো বন্ধ করতে হবে — না হলে অ্যাকাউন্ট মুছলেও সেগুলো থেকে যায়।
+**একটি শর্ত:** আগে অ্যাপ থেকে সব প্রোটেকশন বন্ধ করতে হবে — Monk Mode, Lock My Phone, Strict Mode, Uninstall Protection, Schedule Block, Website Blocker, App Block ও Accountability Partner — এবং চলমান সাবস্ক্রিপশন বাতিল করতে হবে। না হলে অ্যাকাউন্ট মুছলেও সেগুলো থেকে যায়, আর সাবস্ক্রিপশন চালু থাকলে আবেদনটাই আটকে যায়।
+
+**ডিলিটের পর রিফান্ড নেই:** অ্যাকাউন্ট মুছলে সাবস্ক্রিপশন রিফান্ড বা ফেরত পাওয়া যায় না; বিস্তারিত Refund Policy-তে।
 
 **যা মুছে যায়:** প্রোফাইল, পড়াশোনা ও র‍্যাঙ্কিং, ক্লাব-কমিউনিটি-চ্যাট, পার্টনার লিংক ও মেসেজ, সাপোর্ট ইতিহাস, রেফারেল/বটের সঙ্গে যুক্ত তথ্য।
 
@@ -373,13 +379,13 @@ Firebase Analytics ও Crashlytics সব সময় চালু থাকে
 
 **১১.৩ যোগাযোগ:**
 
-- গোপনীয়তা ও ডাটা: socialsentryapp@gmail.com
+- গোপনীয়তা ও ডাটা: ssapphelp@gmail.com
 - সাপোর্ট: ssapphelp@gmail.com
 - ডেভেলপার: mkshaon.com (mkshaon2024@gmail.com)
 
 **১১.৪ কোথায় কাজ করে:** একই নীতি অ্যাপ, socialsentry.online/privacy-policy ও Play Store-এর লিস্টিংয়ে থাকবে। প্রযোজ্য আইন: বাংলাদেশের ডাটা-সুরক্ষা আইন ও Google Play-র User Data নীতি।
 
-*Social Sentry প্রাইভেসি পলিসি · সংস্করণ 1.16 · সর্বশেষ হালনাগাদ ২৪ ডিসেম্বর ২০২৬*
+*Social Sentry প্রাইভেসি পলিসি · সংস্করণ 1.17 · সর্বশেষ হালনাগাদ ২৪ ডিসেম্বর ২০২৬*
 
 ---
 
